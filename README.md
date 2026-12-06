@@ -1,12 +1,3 @@
----
-title: Speech to Text Hindi English
-emoji: 🎤
-colorFrom: blue
-colorTo: red
-sdk: docker
-app_port: 7860
-pinned: false
----
 
 # Speech to Text (Hindi + English) — React + Python + Whisper
 
@@ -47,7 +38,4 @@ Needs: Python 3.10+, Node.js 18+, PostgreSQL (pgAdmin).
    ```
 4. Open http://localhost:5173 in Chrome or Edge, allow the microphone, and click **Start speaking**.
 
-## Deploy (Hugging Face Spaces, Docker)
 
-The `Dockerfile` builds the React app, installs Python packages and downloads the Whisper model.
-Set these as **Secrets** in the Space: `DATABASE_URL` (a hosted PostgreSQL URL) and `DB_SSL=true`.
