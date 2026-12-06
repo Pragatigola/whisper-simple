@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, 'Segoe UI', 'Nirmala UI', sans-serif; background: #f6f7fb; color: #1d2433; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 36px 18px 80px; }
+h1 { margin: 0 0 4px; font-size: 30px; }
+h1 small { font-size: 15px; font-weight: 500; color: #6b7285; margin-left: 6px; }
+h2 { margin-top: 36px; font-size: 20px; }
+.sub { color: #6b7285; margin: 0 0 22px; }
+.hi { color: #c0392b; }
+.en { color: #1f45c4; }
+
+.mic { width: 100%; font-size: 18px; font-weight: 600; padding: 16px; border: none; border-radius: 12px; cursor: pointer; background: #1f45c4; color: #fff; }
+.mic:hover { filter: brightness(1.1); }
+.mic.listening { background: #c0392b; animation: pulse 1.4s infinite; }
+.mic.stopping { background: #8d93a5; cursor: wait; }
+@keyframes pulse { 50% { box-shadow: 0 0 0 8px rgba(192, 57, 43, 0.18); } }
+
+.box { margin-top: 16px; min-height: 130px; padding: 18px; background: #fff; border: 1px solid #dde1ec; border-radius: 12px; font-size: 22px; line-height: 1.6; white-space: pre-wrap; }
+.interim { opacity: 0.5; }
+.hint { color: #9aa1b3; font-size: 16px; }
+.hint.small { font-size: 13px; margin: 8px 0 0; }
+.error { margin-top: 14px; padding: 10px 14px; background: #fdecea; color: #8a1f14; border-radius: 8px; }
+
+.item { background: #fff; border: 1px solid #dde1ec; border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+.item p { margin: 0 0 8px; font-size: 18px; line-height: 1.55; white-space: pre-wrap; }
+.item textarea { width: 100%; font: inherit; font-size: 17px; padding: 10px; border: 1px solid #b8bfd3; border-radius: 8px; }
+.meta { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: #8a91a5; }
+.btns { display: flex; gap: 8px; margin-top: 8px; }
+.meta .btns { margin: 0; }
+.btns button { font: inherit; font-size: 13px; padding: 4px 12px; border: 1px solid #c4cada; background: #fff; border-radius: 6px; cursor: pointer; }
+.btns button:hover { background: #eef1fa; }
+.btns .del { color: #c0392b; border-color: #e6b5af; }
